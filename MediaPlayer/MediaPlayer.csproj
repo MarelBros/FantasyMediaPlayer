@@ -1,0 +1,74 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="1d15115c017c6bb4a28c4c8d212bb8b6.jpg" />
+    <None Remove="4000_16.jpg" />
+    <None Remove="bookback.jfif" />
+    <None Remove="oldpaper.jfif" />
+    <None Remove="Resources\58af03a06c252499281ae91e.png" />
+    <None Remove="Resources\Normal Select.cur" />
+    <None Remove="Resources\Sounds\message.mp3" />
+    <None Remove="Resources\Sounds\owl.wav" />
+    <None Remove="Resources\Sounds\page.mp3" />
+    <None Remove="Resources\Sounds\potion.wav" />
+    <None Remove="Resources\Wizard-Hat-No-Background.png" />
+    <None Remove="tiler.PNG" />
+    <None Remove="Wizard-Hat-No-Background.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\1d15115c017c6bb4a28c4c8d212bb8b6.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\4000_16.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\58af03a06c252499281ae91e.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\back.wmv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\bookback.jfif">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\oldpaper.jfif">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Resource Include="Resources\Normal Select.cur">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Content Include="Resources\Sounds\message.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Sounds\owl.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Sounds\page.mp3">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Sounds\potion.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\tiler.PNG">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Wizard-Hat-No-Background.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="1d15115c017c6bb4a28c4c8d212bb8b6.jpg" />
+    <Resource Include="Wizard-Hat-No-Background.png" />
+  </ItemGroup>
+
+</Project>
